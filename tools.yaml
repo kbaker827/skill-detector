@@ -1,0 +1,64 @@
+tools:
+  analyze_patterns:
+    description: Analyze conversation history to detect usage patterns
+    parameters:
+      days:
+        type: integer
+        description: Number of days of history to analyze
+        required: false
+        default: 7
+    examples:
+      - "Analyze my usage patterns"
+      - "What patterns have you detected?"
+      - "Check my conversation history for patterns"
+      - "Analyze patterns from last 14 days"
+    handler: detector.analyze_conversations
+
+  generate_skill_draft:
+    description: Generate a skill draft based on detected patterns
+    parameters:
+      pattern_name:
+        type: string
+        description: Name of the pattern to generate a skill for
+        required: true
+    examples:
+      - "Generate a skill for home automation"
+      - "Create a skill draft for github operations"
+      - "Build a skill based on my file management pattern"
+      - "Draft a skill for weather checking"
+    handler: detector.generate_skill_draft
+
+  audit_skills:
+    description: Audit existing skills for gaps and improvements
+    parameters: {}
+    examples:
+      - "Audit my skills"
+      - "Check my existing skills for issues"
+      - "Analyze my skill collection"
+      - "What skills need improvement?"
+    handler: detector.audit_skills
+
+  get_recommendations:
+    description: Get skill recommendations based on usage analysis
+    parameters: {}
+    examples:
+      - "What skills should I create?"
+      - "Recommend new skills for me"
+      - "What skills am I missing?"
+      - "Suggest skills based on my usage"
+    handler: detector.get_recommendations
+
+  show_report:
+    description: Show comprehensive skill detector report
+    parameters:
+      days:
+        type: integer
+        description: Days of history to include
+        required: false
+        default: 7
+    examples:
+      - "Show me the skill detector report"
+      - "Generate report"
+      - "What's my skill usage report?"
+      - "Show report for last 30 days"
+    handler: detector.print_report

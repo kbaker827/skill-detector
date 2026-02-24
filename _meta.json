@@ -1,0 +1,8 @@
+{
+  "name": "skill-detector",
+  "version": "1.0.0",
+  "description": "Your AI skill factory. Watches workflows, spots patterns, and auto-drafts complete skills.",
+  "author": "Kyle Baker",
+  "tags": ["skills", "automation", "code-generation", "analysis", "productivity"],
+  "min_openclaw_version": "2025.1.0"
+}
