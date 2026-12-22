@@ -1,5 +1,7 @@
 # Skill Detector 🎯
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **Your AI skill factory.**
 
 Skill Detector watches your OpenClaw workflows, spots repeating patterns, and auto-drafts complete skills for you. It also audits your existing skills, finds gaps, and recommends improvements.
